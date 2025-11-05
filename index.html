@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Simples</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculadora">
+
+    <div class="operacao">
+        <input id="nota1" type="number" placeholder="0">
+        <a>*</a>
+        <input id="nota2" type="number" placeholder="0">
+        <input class="button" type="button" onclick="multiplica()" value="=">
+    </div>
+    <hr>
+    <span class="resultado" id="resMulti">0</span>
+
+    <div class="operacao">
+        <input id="nota3" type="number" placeholder="0">
+        <a>-</a>
+        <input id="nota4" type="number" placeholder="0">
+        <input class="button" type="button" onclick="diminui()" value="=">
+    </div>
+    <hr>
+    <span class="resultado" id="resSub">0</span>
+
+    <div class="operacao">
+        <input id="nota5" type="number" placeholder="0">
+        <a>+</a>
+        <input id="nota6" type="number" placeholder="0">
+        <input class="button" type="button" onclick="soma()" value="=">
+    </div>
+    <hr>
+    <span class="resultado" id="resSoma">0</span>
+
+    <div class="operacao">
+        <input id="nota7" type="number" placeholder="0">
+        <a>/</a>
+        <input id="nota8" type="number" placeholder="0">
+        <input class="button" type="button" onclick="divide()" value="=">
+    </div>
+    <hr>
+    <span class="resultado" id="resDiv">0</span>
+
+</div>
+
+<script src="java.js"></script>
+</body>
+</html>
